@@ -47,6 +47,13 @@ jobs:
             -PbeatweaveGroup="$(sed -n 's/^beatweaveGroup=//p' gradle.properties)" \
             -PbeatweaveVersion="$(sed -n 's/^beatweaveVersion=//p' gradle.properties)" \
             checkPublishedJars nativeSmoke
+      - name: Upload Maven repository
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: maven-0.10.1
+          path: dist/maven
+          if-no-files-found: error
+          retention-days: 14
       - name: Upload Ubuntu 24.04 JVM native library
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
