@@ -20,8 +20,9 @@ some incorrect interpretations and rejects some usable transitions. See
 | `rubberband` | Continuous stereo time stretching with unchanged pitch | GPL-2.0-or-later |
 
 The supplied adapters support Android API 26+ and Linux x86_64/JVM. Android native
-builds cover arm64-v8a, armeabi-v7a and x86_64. Common iOS targets are optional
-(`-PenableAppleTargets=true`); iOS inference and time-stretch adapters are not included.
+builds cover arm64-v8a, armeabi-v7a and x86_64. `analysis` and `learned-beats` also
+build for iOS (`iosArm64`, `iosSimulatorArm64`), but iOS inference and time-stretch
+adapters are not included. The published 0.10.0 packages have no iOS targets.
 
 ## Getting started
 
